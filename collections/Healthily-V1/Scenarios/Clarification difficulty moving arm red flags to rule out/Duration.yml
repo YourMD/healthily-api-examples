@@ -15,7 +15,7 @@ http:
       {
           "type": "generic",
           "included": ["week"],
-          "excluded": ["hour", "day", "year", "month"]
+          "excluded": ["hour", "day", "month", "year"]
       }
   auth:
     type: bearer

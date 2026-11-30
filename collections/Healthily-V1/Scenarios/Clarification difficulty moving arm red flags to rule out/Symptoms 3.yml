@@ -15,7 +15,7 @@ http:
       {
           "type": "symptoms",
           "included": [],
-          "excluded": ["C0037011", "C0239377", "C0152031", "C0015230"]
+          "excluded": ["C0037011", "C0239377", "C0015230", "C0152031"]
       }
   auth:
     type: bearer

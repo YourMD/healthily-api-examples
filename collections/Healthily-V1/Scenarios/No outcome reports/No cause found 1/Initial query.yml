@@ -14,8 +14,8 @@ http:
     data: |-
       {
           "gender": "male",
-          "age": 31,
-          "initial_query": "toe pain, headache"
+          "age": 20,
+          "initial_query": "contracture of joint of hand. difficulty gripping things"
       }
   auth:
     type: bearer

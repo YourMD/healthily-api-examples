@@ -1,7 +1,7 @@
 info:
   name: Symptoms 4
   type: http
-  seq: 13
+  seq: 12
 
 http:
   method: POST
@@ -14,8 +14,8 @@ http:
     data: |-
       {
           "type": "symptoms",
-          "included": [],
-          "excluded": ["C0007859", "C0020429", "C0023222", "C0028643"]
+          "included": ["CM001123"],
+          "excluded": ["C0332563", "C0241165", "C0239833"]
       }
   auth:
     type: bearer
