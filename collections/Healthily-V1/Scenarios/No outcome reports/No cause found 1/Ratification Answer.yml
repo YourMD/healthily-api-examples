@@ -14,7 +14,7 @@ http:
     data: |-
       {
           "type": "generic",
-          "included": ["assessment_C0018681", "assessment_C0241416"],
+          "included": ["assessment_C0158113", "assessment_CM000839"],
           "excluded": []
       }
   auth:
